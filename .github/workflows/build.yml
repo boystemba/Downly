@@ -26,9 +26,6 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Extract Downly source
         run: unzip -q Downly-V2-Glass-Source.zip -d source
 
